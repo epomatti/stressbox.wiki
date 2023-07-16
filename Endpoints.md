@@ -10,7 +10,7 @@
 
 
 
-## `/cpu`
+## /cpu
 
 Runs a Fibonacci sequence to force high CPU demand. Use with your favorite load testing tool to test your auto-scaling configuration and other resilience scenarios.
 
