@@ -10,9 +10,17 @@
 
 
 
-## CPU
+## `/cpu`
 
-Path: `/cpu/x={number}`
+Runs a Fibonacci sequence to force high CPU demand. Use with your favorite load testing tool to test your auto-scaling configuration and other resilience scenarios.
+
+- Path: `/cpu=x={n}`
+
+Example:
+
+```sh
+curl localhost:8080/cpu?x=40
+```
 
 ## Environment Variables
 
