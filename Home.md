@@ -27,3 +27,16 @@ Push a tag to trigger a Docker build and publish:
 git tag v*.*.*
 git push --tags
 ```
+
+## Testing
+
+```
+go test ./...
+```
+
+To generate coverate:
+
+```
+go test -v -coverprofile cover.out ./...
+go tool cover -html cover.out -o cover.html
+```
